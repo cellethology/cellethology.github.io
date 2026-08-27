@@ -54,6 +54,13 @@ const siteContent = {
     // Publications
     allPublications: [
         {
+            title: "The Landscape of Single-Cell Foundation Models: Design Principles, Applications, and Open Challenges",
+            authors: "Shiyu Jiang, Zhaoyu Fang, Yujie Zhang, Xuting Zhang, Jérémie Kalfon, Weixu Wang, Xi Fu, Aakash Patel, Syed Rizvi, Yuancheng Ryan Lu, Siyu He, Yixin Wang, Kejun Ying, Peter Pao-Huang, Yifan Lu, Weizu Xu, Mengchen Wang, Ziyang Miao, Jianhui Lin, Jimmy Ding, Zitong Jerry Wang, Wei Ouyang, Tianlong Chen, Guoxian Yu, Min Li, Jiayi Ma, Fei Wang, Yuying Xie, Jiliang Tang, Raul Rabadan, David van Dijk, Pengtao Xie, Peng He, Emily B. Fox, Le Song, Fabian J. Theis, Eric Xing, Christina V. Theodoris, Xiaojie Qiu, Jiayuan Ding",
+            journal: "Preprints.org (2026)",
+            image: "/asset/pub/CIFM.webp",
+            url: "https://www.preprints.org/manuscript/202608.1166"
+        },
+        {
             title: "Evaluating DNA Function Understanding in Genomic Language Models Using Evolutionarily Implausible Sequences",
             authors: "Shiyu Jiang, Xuyin Liu, Zitong Jerry Wang",
             journal: "ACS Synthetic Biology (2026)",
